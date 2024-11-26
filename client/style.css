@@ -182,3 +182,81 @@ hr {
 #logout-button:hover {
   background-color: #da190b;
 }
+
+/* Login and Register Page Styles */
+#signin-page,
+#register-page {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f1f1e6;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#signin-page input,
+#register-page input,
+#card-creator-container input[type="color"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 2px solid #eee458;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+#signin-page input:focus,
+#register-page input:focus,
+#card-creator-container input[type="color"]:focus {
+  outline: none;
+  border-color: #a6b370;
+  box-shadow: 0 0 5px rgba(166, 179, 112, 0.5);
+}
+
+#login-btn,
+#create-account-btn,
+#save-color-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #a6b370;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+#login-btn:hover,
+#create-account-btn:hover,
+#save-color-button:hover {
+  background-color: #475018;
+}
+
+#show-register-btn,
+#show-login-btn {
+  background-color: transparent;
+  color: #475018;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#show-register-btn:hover,
+#show-login-btn:hover {
+  color: #a6b370;
+}
+
+/* Color Picker Styles */
+#colorPicker {
+  width: 100%;
+  height: 50px;
+  padding: 0;
+  border: 2px solid #eee458;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
