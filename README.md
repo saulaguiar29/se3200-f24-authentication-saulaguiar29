@@ -42,3 +42,11 @@ password TEXT)
 | Create Pokémon member              | `POST`     | `/pokemons`               |
 | Update Pokémon member              | `PUT`      | `/pokemons/<id>`          |
 | Delete Pokémon member              | `DELETE`   | `/pokemons/<id>`          |
+| Save Color member                  | `PUT`      | `/sessions/settings`      |
+| Create User member                 | `POST`     | `/users`                  |
+| Login User member                  | `POST`     | `sessions/auth`           |
+| Logout User member                 | `POST`     | `sessions/logout`         |
+| Create session member              | `POST`     | `/sessions`               |
+
+
+
