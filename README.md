@@ -10,6 +10,11 @@
 - **move** (string)
 - **description** (string)
 
+**User**
+- **first_name** (string)
+- **last_name** (string)
+- **email** (string)
+- **password**
 
 ## Schema
 ```sql
@@ -21,6 +26,13 @@ CREATE TABLE pokemons (
     move TEXT,
     description TEXT
 );
+
+CREATE TABLE users(
+id INTEGER PRIMARY KEY,
+first_name TEXT,
+last_name TEXT,
+email TEXT,
+password TEXT)
 ```
 ### REST Endpoints
 | **Name**                          | **Method** | **Path**                  |
